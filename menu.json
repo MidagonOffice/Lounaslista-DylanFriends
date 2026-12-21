@@ -1,67 +1,51 @@
 {
-  "updated": "2026-12-18T16:54:13.917150+00:00",
+  "updated": "2026-12-21T12:52:25.284127+00:00",
   "items": [
     {
-      "date": "2026-12-14",
-      "title": "Maanantai 14.12.",
+      "date": "2026-12-21",
+      "title": "Maanantai 21.12.",
       "lines": [
         "Salaattivalikoima kauden kasviksista, lämmintä leipää ja päivän keittoa",
-        "Meksikolaista tomaatti-mustapapukeittoa (V, G), nachoja ja tuoretta korianteria (V, G)",
-        "Kalaa ja kasviksia rapeassa valkosipuli-chilikastikkeessa (M, G) ja jasmiiniriisiä (V, G)",
-        "Voikanaa \"Butter chicken\" (L, G) ja jasmiiniriisiä (V, G)",
-        "Chimichurri-papupihvejä (V, G), chili-mangomajoneesia (M, G, vegaaninen vaihtoehto saatavilla) ja paahdettua perunaa (V, G)",
-        "Hasselpähkinä-cappuccino-moussea (L, G)",
+        "Pinaattikeittoa ja kananmunaa (L, G) (ASIAKASTOIVE)",
+        "Jauhelihakastiketta (L) ja persiljaperunamuusia (L, G)",
+        "Cheddar-kanaa, nachoja (L, G) ja jasmiiniriisiä (V, G) (ASIAKASTOIVE)",
+        "Paistettua tofua ja sieniä sweet & sour -kastikkeessa (V, G) ja jasmiiniriisiä (V, G)",
+        "Geisha-suklaamoussea pähkinöillä (L)",
         "Vasta jauhettua kahvia Vallilan paahtimolta"
       ]
     },
     {
-      "date": "2026-12-15",
-      "title": "Tiistai 15.12.",
+      "date": "2026-12-22",
+      "title": "Tiistai 22.12.",
       "lines": [
         "Salaattivalikoima kauden kasviksista, lämmintä leipää ja päivän keittoa",
-        "Aurajuusto-punajuurisosekeittoa (L, G) ja krutonkeja (V)",
-        "Naudanlihapyöryköitä (L, G), ruskeaa kastiketta (L), perunamuusia (L, G) ja puolukkasurvosta (V, G) (ASIAKASTOIVE)",
-        "Marry me -kanaa (L, G) ja jasmiiniriisiä (V, G)",
-        "Tofua ja nuudelia Pad Thai (M, G, sis. kalaa ja pähkinää, saatavana myös vegaaninen vaihtoehto)",
-        "Karpalokiisseliä (M, G) ja kinuskikermaa (L, G)",
+        "Ruohosipulilla maustettua palsternakkakeittoa (L, G) ja rapeita krutonkeja (V)",
+        "Kalaa sitruuna-voikastikkeessa (L, G) ja tilliperunaa (L, G)",
+        "Rapeaa kanaa (M, G), ranch-kastiketta (L, G) ja lohkoperunoita (V, G)",
+        "Falafel-pyöryköitä (V, G), lohkoperunoita (V, G) ja sitruuna-jalapenokermaviiliä (L, G, vegaaninen pyydettäessä)",
+        "Friendsin jouluinen jälkiruokabuffet (L)",
         "Vasta jauhettua kahvia Vallilan paahtimolta"
       ]
     },
     {
-      "date": "2026-12-16",
-      "title": "Keskiviikko 16.12.",
+      "date": "2026-12-23",
+      "title": "Keskiviikko 23.12.",
       "lines": [
-        "Dylanin jouluinen salaattipöytä, mallasleipää, joululimppua ja voita",
-        "Vaihtuva ja runsas valikoima salaatteja",
-        "JOULULOUNAS: Kinkkua (M, G), vegaanista \"joulukinkkua\" (V), hunajaista kananrintaa (L, G), joulun parhaat laatikot (L), herneitä, luumuja (V, G), keitettyä perunaa (V, G), talon joulusinappia (V, G)",
-        "Luumurahkaa ja karpalokastiketta (L, G), piparkakkuja, aurajuustomoussea ja viikunahilloa (L), glögiä lisukkeiden kera (V, G, jälkiruoat saatavilla myös vegaanisina)",
-        "Vasta jauhettua kahvia Vallilan paahtimolta"
+        "Ravintolamme on tänään suljettu."
       ]
     },
     {
-      "date": "2026-12-17",
-      "title": "Torstai 17.12.",
+      "date": "2026-12-24",
+      "title": "Torstai 24.12.",
       "lines": [
-        "Salaattivalikoima kauden kasviksista, lämmintä leipää ja päivän keittoa",
-        "Perinteistä hernekeittoa lihalla (M, G) saatavana myös kasvisvaihtoehto (V, G) sipulia ja sinappia (V, G)",
-        "Rapeaa Bang Bang -kanaa (L, G) ja ranskalaisia (V, G)",
-        "Pastaa frutti di mare; linguine-pastaa ja meren herkkuja tomaattisessa kastikkeessa (L)",
-        "Marokkolaista voipaputaginea (V, G), riisiä (V, G) ja minttu-jugurttikastiketta (L, G, saatavana myös vegaanisena)",
-        "Pannukakkua, kermavaahtoa ja vadelmahilloa (L)(saatavana myös gluteenittomana ja vegaanisena)",
-        "Vasta jauhettua kahvia Vallilan paahtimolta"
+        "Ravintolamme on tänään suljettu."
       ]
     },
     {
-      "date": "2026-12-18",
-      "title": "Perjantai 18.12.",
+      "date": "2026-12-25",
+      "title": "Perjantai 25.12.",
       "lines": [
-        "Salaattivalikoima kauden kasviksista, lämmintä leipää ja päivän keittoa",
-        "Sitruunaista kikhernekeittoa (V, G) ja valkosipulikrutonkeja (V)",
-        "Kebabia Dylanin tapaan (M, G), ranskalaisia (V, G), pitaleipää (V) ja jugurttikastiketta (L, G)",
-        "Kanaa aurajuustokastikkeessa (L, G) ja jasmiiniriisiä (V, G)",
-        "Vebabbia Dylanin tapaan (V), ranskalaisia (V, G), pitaleipää (V) ja jogurttikastiketta (L, G, vegaaninen vaihtoehto saatavilla)",
-        "Uuniomenaa ja karamellivaahtoa (L, G)",
-        "Vasta jauhettua kahvia Vallilan paahtimolta"
+        "Ravintolamme on tänään suljettu."
       ]
     }
   ]
