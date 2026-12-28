@@ -1,49 +1,55 @@
 {
-  "updated": "2026-12-25T18:40:40.393072+00:00",
+  "updated": "2026-12-28T14:05:50.392645+00:00",
   "items": [
     {
-      "date": "2026-12-21",
-      "title": "Maanantai 21.12.",
+      "date": "2026-12-28",
+      "title": "Maanantai 28.12.",
       "lines": [
         "Salaattivalikoima kauden kasviksista, lämmintä leipää ja päivän keittoa",
-        "Pinaattikeittoa ja kananmunaa (L, G) (ASIAKASTOIVE)",
-        "Jauhelihakastiketta (L) ja persiljaperunamuusia (L, G)",
-        "Cheddar-kanaa, nachoja (L, G) ja jasmiiniriisiä (V, G) (ASIAKASTOIVE)",
-        "Paistettua tofua ja sieniä sweet & sour -kastikkeessa (V, G) ja jasmiiniriisiä (V, G)",
-        "Geisha-suklaamoussea pähkinöillä (L)",
+        "Punajuuri-vuohenjuustokeittoa (G) ja rapeita valkosipulikrutonkeja (V)",
+        "Spaghetti alla Carbonara: spaghettia pekonilla, kananmunalla ja parmesaanilla (L)",
+        "Paneroitua kanaleikettä (L, gluteeniton pyydettäessä), Choron-kastiketta (L, G) ja rapeita lohkoperunoita (V, G)",
+        "Vegaanista Tikka Masalaa tofusta ja kukkakaalista (V, G) ja jasmiiniriisiä (V, G)",
+        "Mangorahkaa (L, G)",
         "Vasta jauhettua kahvia Vallilan paahtimolta"
       ]
     },
     {
-      "date": "2026-12-22",
-      "title": "Tiistai 22.12.",
+      "date": "2026-12-29",
+      "title": "Tiistai 29.12.",
       "lines": [
         "Salaattivalikoima kauden kasviksista, lämmintä leipää ja päivän keittoa",
-        "Ruohosipulilla maustettua palsternakkakeittoa (L, G) ja rapeita krutonkeja (V)",
-        "Kalaa sitruuna-voikastikkeessa (L, G) ja tilliperunaa (L, G)",
-        "Rapeaa kanaa (M, G), ranch-kastiketta (L, G) ja lohkoperunoita (V, G)",
-        "Falafel-pyöryköitä (V, G), lohkoperunoita (V, G) ja sitruuna-jalapenokermaviiliä (L, G, vegaaninen pyydettäessä)",
-        "Friendsin jouluinen jälkiruokabuffet (L)",
+        "Basilikalla maustettua tomaattikeittoa (V, G) ja fetamurua (L, G)",
+        "Rapeaa kalaa (M), remouladekastiketta (L, G) ja perunamuusia (L, G)",
+        "Naudanlihapyöryköitä (L, G), pippurikermakastiketta (L, G) ja perunamuusia (L, G) (ASIAKASTOIVE)",
+        "Pasta Arrabiataa ja vegaanisia jauhispyöryköitä (V, gluteeniton pyydettäessä)",
+        "Puutarhamarja-kauratrifleä (L, G)",
         "Vasta jauhettua kahvia Vallilan paahtimolta"
       ]
     },
     {
-      "date": "2026-12-23",
-      "title": "Keskiviikko 23.12.",
+      "date": "2026-12-30",
+      "title": "Keskiviikko 30.12.",
+      "lines": [
+        "Salaattivalikoima kauden kasviksista, lämmintä leipää ja päivän keittoa",
+        "Vegaanista Oumph-kaalikeittoa (V, G)",
+        "Valkosipuli-yrttivoilla täytettyä Kiovan kanaa (sis. maito ja gluteeni), rapeita maalaisperunoita (V, G) ja valkosipuliaiolia (M, G) (ASIAKASTOIVE)",
+        "Juustogratinoitua kalaa ja katkarapuja (L, G) ja jasmiiniriisiä (V, G)",
+        "Härkistä ja kasviksia Korean BBQ -kastikkeessa (V, G) ja jasmiiniriisiä (V, G)",
+        "Suklaa-pistaasimoussea (G)",
+        "Vasta jauhettua kahvia Vallilan paahtimolta"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Torstai 31.12.",
       "lines": [
         "Ravintolamme on tänään suljettu."
       ]
     },
     {
-      "date": "2026-12-24",
-      "title": "Torstai 24.12.",
-      "lines": [
-        "Ravintolamme on tänään suljettu."
-      ]
-    },
-    {
-      "date": "2026-12-25",
-      "title": "Perjantai 25.12.",
+      "date": "2027-01-01",
+      "title": "Perjantai 1.1.",
       "lines": [
         "Ravintolamme on tänään suljettu."
       ]
